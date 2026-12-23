@@ -1,0 +1,24 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KERJAIN — Pasar Kerja Indonesia</title><link rel="stylesheet" href="app.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b46ff'/%3E%3Cpath fill='white' d='M6 6h6v20H6zm7 10L20 6h7l-7 10 7 10h-7Z'/%3E%3C/svg%3E"></head>
+<body><header><div class="wrap">
+<a href="#ringkasan" class="brand"><svg width="33" height="32" viewBox="0 0 36 34" fill="currentColor"><path d="M0 2H9V32H0ZM11 16 21 2H34L23 16ZM11 18H23L34 32H21Z"/></svg>KERJAIN</a>
+<nav><a href="#ringkasan">Ringkasan</a><a href="#lowongan">Lowongan</a><a href="#gaji">Estimasi Gaji</a><a href="#skill">Peta Skill</a></nav>
+<div class="actions"><button id="saved" aria-label="Lowongan tersimpan" title="Tersimpan"><i data-icon="save"></i><sup hidden></sup></button><button class="blue" id="cv"><i data-icon="upload"></i>Analisis CV</button></div></div></header>
+<main class="wrap"><div id="ringkasan">
+<section class="hero"><div class="art" aria-hidden="true"></div>
+<div class="eyebrow"><b></b> DATA & ANALYTICS</div>
+<h1>Pasar kerja Indonesia<span>.</span></h1><p>Jelajahi lowongan, gaji, dan skill yang dicari perusahaan.</p></section>
+<div class="filters"><label><i data-icon="bag"></i><select id="role" aria-label="Bidang pekerjaan"></select></label><label><i data-icon="pin"></i><select id="place" aria-label="Provinsi"></select></label><label><i data-icon="layers"></i><select id="level" aria-label="Level"></select></label><button id="reset"><i data-icon="refresh"></i>Reset</button><button class="period source"><i data-icon="calendar"></i>25 Agu – 24 Sep 2025<i data-icon="info"></i></button></div>
+<div id="stats" aria-live="polite"></div>
+<div class="duo"><section class="panel map"><div class="title"><h2>Sebaran lowongan</h2><div class="seg"><button aria-label="Peta" title="Peta" aria-pressed="true"><i data-icon="map"></i></button><button aria-label="Daftar provinsi" title="Daftar provinsi" aria-pressed="false"><i data-icon="list"></i></button></div></div>
+<div id="geo"><svg id="atlas" viewBox="-12 -8 984 390" aria-label="Peta lowongan berdasarkan provinsi"></svg><div class="zoom"><button aria-label="Perbesar peta">+</button><button aria-label="Perkecil peta">−</button><button aria-label="Atur ulang peta"><i data-icon="target"></i></button></div><div id="mapTip"></div></div>
+<div id="areas" hidden></div><div class="caption"><span class="scale">Sedikit <b></b><b></b><b></b><b></b> Banyak</span><span id="extent"></span></div></section>
+<section class="panel top"><div class="title"><h2>Skill teratas</h2><button class="text" id="allSkills">Lihat semua <i data-icon="arrow"></i></button></div><div id="ranks"></div><div class="caption" id="rankCaption"></div></section></div>
+</div>
+<section id="lowongan" class="part"><div class="eyebrow"><b></b> ARSIP JOBSTREET</div><div class="title"><h2>Daftar lowongan<span>.</span></h2><button class="outline" id="export"><i data-icon="download"></i>Unduh CSV</button></div>
+<div class="search"><label><i data-icon="search"></i><input id="q" placeholder="Cari posisi, perusahaan, atau kota" aria-label="Cari lowongan"></label><label><select id="tool" aria-label="Filter skill"></select></label><label><select id="sort" aria-label="Urutan"><option value="default">Urutan sumber</option><option value="salary">Gaji tertinggi</option><option value="az">Nama posisi A–Z</option></select></label></div>
+<div id="count"></div><div id="jobs"></div><div id="pages"></div></section>
+<section id="gaji" class="part"><div class="eyebrow"><b></b> SIMULASI CATBOOST</div><h2>Estimasi gaji<span>.</span></h2><div class="twins"><div class="panel salaryForm"><h3>Pilih profil pekerjaan</h3><p>Simulasi ini terpisah dari filter ringkasan.</p><div id="inputs"></div></div><div id="result" class="panel" aria-live="polite"></div></div></section>
+<section id="skill" class="part"><div class="eyebrow"><b></b> KONEKSI SKILL</div><h2>Peta skill<span>.</span></h2><div class="twins"><div class="panel net"><svg viewBox="0 0 420 306" id="graph"></svg></div><div class="panel"><h3>Skill yang sering muncul bersama</h3><p>Pilih salah satu simpul untuk menjelajahi pasangan skill di seluruh arsip.</p><div id="pair"></div><button class="blue analyze">Analisis CV saya <i data-icon="arrow"></i></button></div></div></section>
+<footer><strong>KERJAIN</strong><span>Muhammad Rasya Samrid Pratama</span><button class="text source">Sumber data & metode <i data-icon="out"></i></button></footer>
+</main><dialog><form method="dialog"><button aria-label="Tutup">×</button></form><div id="content"></div></dialog>
+<script src="jobs.js"></script><script src="map.js"></script><script src="pdf.worker.min.js"></script><script src="pdf.min.js"></script><script src="app.js"></script></body></html>

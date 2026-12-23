@@ -1,0 +1,14 @@
+*.pdf
+*.csv
+*.xlsx
+*.zip
+*.tsv
+.env*
+.vercel/
+geo.json
+lib/
+__pycache__/
+node_modules/
+KERJAIN.html
+cv.png
+[0-9]*.png
